@@ -1,0 +1,12 @@
+﻿变量,含义,单位或范围,状态
+participant_id,匿名参与者编号,字符串,待采集
+story_id,材料编号,字符串,待定
+label_condition,标签条件,none/ai_assisted/ai_generated,拟定
+credibility_mean,可信度均分,拟1—7分,题项待定
+reading_intention,当前阅读意愿,拟1—7分,题项待定
+sharing_intention,分享意愿,拟1—7分,题项待定
+human_involvement_mean,人工参与感知,计分待定,题项待定
+ai_literacy_score,AI素养,待定,量表待确认
+label_noticed,是否注意标签,编码待定,待预试
+label_understanding,标签理解,分类编码待定,待预试
+response_time_seconds,反应时间,秒,工具待确认
