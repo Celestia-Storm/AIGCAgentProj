@@ -1,0 +1,140 @@
+{
+  "dataset": "Altay & Gilardi (2024) Study 1, cleaned OSF data (external, not project primary data)",
+  "osf_node": "a4y7s",
+  "accessed": "2026-12-25",
+  "files": [
+    {
+      "file": "data_wide_clean.xlsx",
+      "bytes": 285193,
+      "sha256": "3e2f71eec91dae23709f4cbb8302efc95909821f7346762d52670d3da7d9db5e"
+    },
+    {
+      "file": "data_long_clean.xlsx",
+      "bytes": 3310404,
+      "sha256": "d3ebeece917a7c00b7e3fa8226cf1a0cac79519acf5e2752fdd1395b232a01c4"
+    }
+  ],
+  "shapes": {
+    "wide": [
+      1971,
+      31
+    ],
+    "long": [
+      31536,
+      32
+    ]
+  },
+  "counts": {
+    "wide_participants": 1971,
+    "long_rows": 31536,
+    "condition_wide": {
+      "Control": 395,
+      "Correct": 393,
+      "FalseLabel": 393,
+      "Missing": 394,
+      "Noise": 396
+    },
+    "dv_participants": {
+      "Accuracy": 987,
+      "Sharing": 984
+    },
+    "rating_range": [
+      1,
+      6
+    ],
+    "age_missing_wide": 10,
+    "age_zero": 1
+  },
+  "checks": [
+    {
+      "name": "wide rows = one row per participant",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": "1971 rows, 1971 unique PROLIFIC_PID"
+    },
+    {
+      "name": "wide and long cover the same participant IDs",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": ""
+    },
+    {
+      "name": "every participant has 16 long rows",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": "rows/participant min=16, max=16"
+    },
+    {
+      "name": "unique key (participant, Set, News_number, True_False, DV)",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": "31536 rows, 31536 unique key values"
+    },
+    {
+      "name": "naive key without True_False would wrongly flag rows (WARNING, not a defect)",
+      "status": "warn",
+      "n_violations": 15768,
+      "detail": "Do NOT de-duplicate on participant+news+DV: each news has a True and a False version."
+    },
+    {
+      "name": "one DV (Accuracy or Sharing) per participant",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": "Accuracy participants=987; Sharing participants=984"
+    },
+    {
+      "name": "one Set (A or B) per participant",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": ""
+    },
+    {
+      "name": "8 news numbers x 2 truth values per participant/DV",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": ""
+    },
+    {
+      "name": "Ratings has no missing values",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": ""
+    },
+    {
+      "name": "Ratings are integers in [1, 6]",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": "min=1, max=6"
+    },
+    {
+      "name": "Ratings distribution is a 1-6 scale (observed categories)",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": ""
+    },
+    {
+      "name": "missingness in WIDE table is limited to Age",
+      "status": "pass",
+      "n_violations": 10,
+      "detail": "wide missing={'Age': 10}; Age missing %= 0.51"
+    },
+    {
+      "name": "Age is inside a plausible adult range",
+      "status": "warn",
+      "n_violations": 1,
+      "detail": "Age=0 count=1; Age<18 count=1; max=86.0"
+    },
+    {
+      "name": "five Condition levels present (not our 2x2)",
+      "status": "pass",
+      "n_violations": 0,
+      "detail": "{'Control': 395, 'Correct': 393, 'FalseLabel': 393, 'Missing': 394, 'Noise': 396}"
+    }
+  ],
+  "summary": {
+    "pass": 12,
+    "warn": 2,
+    "fail": 0
+  },
+  "note": "Structural checks pass for the public clean files. Age=0 and missing Age are flagged as anomalies for follow-up, not silently changed. This dataset cannot test Q04: its conditions are not our wording x review 2x2."
+}

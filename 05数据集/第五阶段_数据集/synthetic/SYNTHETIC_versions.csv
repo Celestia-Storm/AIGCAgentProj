@@ -1,0 +1,17 @@
+﻿version_id,story_id,condition,wording,review_shown,label_text,review_text,placement,content_hash,approved
+N01_A,N01,A,0,0,AI辅助制作,,标题下方，正文上方,SYNTHETIC-N01_A,1
+N01_B,N01,B,1,0,AI生成,,标题下方，正文上方,SYNTHETIC-N01_B,1
+N01_C,N01,C,0,1,AI辅助制作,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N01_C,1
+N01_D,N01,D,1,1,AI生成,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N01_D,1
+N02_A,N02,A,0,0,AI辅助制作,,标题下方，正文上方,SYNTHETIC-N02_A,1
+N02_B,N02,B,1,0,AI生成,,标题下方，正文上方,SYNTHETIC-N02_B,1
+N02_C,N02,C,0,1,AI辅助制作,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N02_C,1
+N02_D,N02,D,1,1,AI生成,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N02_D,1
+N03_A,N03,A,0,0,AI辅助制作,,标题下方，正文上方,SYNTHETIC-N03_A,1
+N03_B,N03,B,1,0,AI生成,,标题下方，正文上方,SYNTHETIC-N03_B,1
+N03_C,N03,C,0,1,AI辅助制作,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N03_C,1
+N03_D,N03,D,1,1,AI生成,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N03_D,1
+N04_A,N04,A,0,0,AI辅助制作,,标题下方，正文上方,SYNTHETIC-N04_A,1
+N04_B,N04,B,1,0,AI生成,,标题下方，正文上方,SYNTHETIC-N04_B,1
+N04_C,N04,C,0,1,AI辅助制作,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N04_C,1
+N04_D,N04,D,1,1,AI生成,本文已由人工编辑审核,标题下方，正文上方,SYNTHETIC-N04_D,1

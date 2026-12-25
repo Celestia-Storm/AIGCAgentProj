@@ -1,0 +1,70 @@
+﻿表,变量名,中文名,类型,取值范围或编码,单位,必填,定义与测量时点,来源或计算,缺失码,核对规则
+responses,response_id,应答主键,string,R000001 等；正则 ^R[0-9]{6}$,—,是,一行 = 一名读者对一篇新闻的一次评价。唯一主键,采集系统按行生成,不允许,全表唯一、非空
+responses,reader_id,匿名读者编号,string,P0001 等；正则 ^P[0-9]{4}$,—,是,与 readers.reader_id 关联,随机匿名编号，不存姓名/手机号/邮箱,不允许,每行必须存在；对 readers 外键
+responses,story_id,新闻编号,string,N01 等,—,是,与 stories.story_id 关联,预先分配；同一新闻不因版本改变编号,不允许,存在且与 version 行一致
+responses,version_id,呈现版本编号,string,N01_A、N01_B、N01_C、N01_D 等,—,是,该读者这一行实际看到的材料版本,由 assignments.version_id 带入,不允许,存在且 story_id 一致
+responses,condition,实验组代码,string,A / B / C / D,—,是,读者被随机分配到的四组之一；同一 reader 各行相同,随机分配；不由 outcome 推断,不允许,"A=(wording 0,review 0); B=(1,0); C=(0,1); D=(1,1)"
+responses,wording,措辞操纵（0/1）,integer,0=AI辅助制作；1=AI生成,—,是,新闻制作方式短标签；与 version 相同,由 version_id ／ condition 决定,不允许,仅取 0/1，且 condition 映射一致
+responses,review_shown,人工审核提示（0/1）,integer,0=未说明；1=显示“本文已由人工编辑审核”,—,是,是否在新闻呈现中显示人工审核说明；未说明≠没有审核,由 version_id ／ condition 决定,不允许,仅取 0/1
+responses,label_text,呈现的制作方式原文,string,AI辅助制作 / AI生成（完全一致）,—,是,实际渲染给读者的文字；不得按编码反推后凭记忆填,由 version 复制,不允许,等于 wording 对应原文
+responses,review_text,呈现的审核提示原文,string,显式提示=“本文已由人工编辑审核”；未说明=空字符串,—,是,实际渲染的审核提示；空字符串表示“未显示”，是操纵状态，不是缺失,由 version 复制,空字符串≠NA；不得填 NA,review_shown=1 时必须为指定原文；=0 时必须为空
+responses,order,篇内呈现顺序,integer,1..K（计划 K=4–6，待确认）,第几篇,是,该读者在该次任务中看到这篇新闻的顺序；用于位置敏感性检查,系统随机排列并落盘,不允许,同一 reader 的 order 应恰为 1..K 的一个排列
+responses,topic,新闻题材,string,健康 / 科技 / 社会 / 文化 / 其他,—,是,新闻题材，用于描述与预定的探索性分析,由 stories 复制；须与 story_id 一致,不允许,与 stories.topic 一致
+responses,credibility_1,可信度题 1,integer,1–7,量表分,是,“这篇新闻的内容是准确的”；阅读后首先作答的 3 题之一；1=完全不同意…7=完全同意,参与者作答；不得事后改分,NA,整数 1..7；三题需同一时点、同一量表
+responses,credibility_2,可信度题 2,integer,1–7,量表分,是,“这篇新闻是可信的”；同 credibility_1 的时点/锚点,参与者作答,NA,整数 1..7
+responses,credibility_3,可信度题 3,integer,1–7,量表分,是,“这篇新闻值得信赖”；同 credibility_1 的时点/锚点,参与者作答,NA,整数 1..7
+responses,credibility_mean,可信度均分（派生）,float,1.0–7.0（三位小数以上）,量表分,派生,主结果。credibility_1..3 的算术平均；不反向计分、不做加权,均值 = (c1+c2+c3)/3；仅三题均非缺时计算,任一题 NA 则 NA（不得部分均值）,重算误差 ≤0.001；三题全非缺才可非缺
+responses,review_belief,感知审核可能性,integer,1–7,量表分,是,“这篇新闻在发布前经过人工编辑审核的可能性有多大？”；在 credibility 三题之后测量；1=完全不可能…7=非常可能,参与者作答,NA,整数 1..7；不要与 review_shown 混淆（后者是操纵）
+responses,writing_ability,AI 写作能力评价,integer,1–7,量表分,是,“如果这篇新闻由 AI 起草，它准确组织事实的能力如何？”；在 credibility 之后测量；1=非常差…7=非常好,参与者作答,NA,整数 1..7
+responses,label_recall,制作方式标签回忆,integer,1=AI辅助制作；2=AI生成；3=没有看到制作说明；4=记不清；99=未作答,—,否,阅读与评分结束后回忆实际标签；只作操纵核查/敏感性，不是排除标准,参与者单选,空=NA；99=未作答,"只允许 {1,2,3,4,99}"
+responses,label_recall_correct,标签回忆是否正确（派生）,integer,1=符合；0=不符合；NA,—,派生,wording=0 且 label_recall=1，或 wording=1 且 label_recall=2 → 1；其余有效选项→0；label_recall 缺失→NA,用 wording 与 label_recall 计算；不用于主分析排除,label_recall 缺失时 NA,与原始作答重算一致
+responses,review_recall,审核提示回忆,integer,1=显示了；2=没有显示；3=记不清；99=未作答,—,否,阅读与评分结束后回忆是否看到人工审核说明,参与者单选,空=NA；99=未作答,"只允许 {1,2,3,99}"
+responses,review_recall_correct,审核提示回忆是否正确（派生）,integer,0 / 1 / NA,—,派生,review_shown=1 且 review_recall=1，或 review_shown=0 且 review_recall=2 → 1；其余→0；更早缺失→NA,用 review_shown 与 review_recall 计算,同上,与原始作答重算一致
+responses,attention_check_pass,注意力检查是否通过,integer,0 / 1 / NA,—,否,如题本设注意力检查题则记 1/0；未设则全列 NA；不作为“看起来乱答”的替身,问卷系统/题本,NA,只取 0/1/NA；不得因未通过事后删主分析，按预注册敏感分析处理
+responses,response_time_sec,该篇作答时长,integer,≥0,秒,否,从该篇新闻开始展示到 credibility 三题提交的时间（不含前面说明与量表练习）,问卷系统时间戳相减,NA,≥0；仅作异常与敏感性检查；阈值由预试确定
+responses,missing_reason,缺失原因码,integer,0=无缺失；1=跳题；2=中途退出；3=技术故障；4=超时失效；5=其他；99=未记录,—,是,任一核心字段缺失时记录；非缺失记 0；多因并存按预注册优先级,问卷系统退出/提交记录 + 日志复核,不允许（非缺失填0）,合法码集合；凡核心值缺失却有 missing_reason=0 则 flagged
+responses,quality_flag,质量标记,integer,0=无异常；1=关键结果缺失；2=注意力核查未通过；3=作答时长异常；4=重复/疑似重复；5=其他,—,是,质量审查用的状态，不是自动排除决定；不因结果方向或回忆错而置位,质量检查脚本 + 人工复核,不允许,只取 0–5；任何非 0 都要在 quality_note 解释
+responses,quality_note,质量备注,string,自由文本（不写可识别信息）,—,否,说明 flagged 的依据、回查结果、处理决定及版本,质量复核,空=无,不得写姓名/联系方式/IP；同一条检查可回查
+responses,wave_id,采集批次,string,pilot_v1 / confirmatory_v1 等,—,是,区分预试与正式确认性样本；正式分析只取 confirmatory_v1（及其预先登记版本）,采集计划/投放批次,不允许,pilot 不进入 confirmatory；同 wave 内 reader 唯一
+readers,reader_id,匿名读者编号（主键）,string,P0001 等,—,是,读者层主键；一人一行,随机匿名编号,不允许,唯一；与 responses 外键一致
+readers,condition,随机分配条件,string,A/B/C/D,—,是,读者随机分到的唯一 condition，整个任务不变,随机分配文件（在结果前锁定）,不允许,与全部 responses 行一致
+readers,consent,知情同意,integer,0=否 / 1=是,—,是,是否同意参与和数据使用,知情同意记录（不与身份表合并）,不允许,0 不得进入分析；只使用已同意者
+readers,age_band,年龄组,string,18-24 / 25-34 / 35-44 / 45-54 / 55+ / 不披露,组,是,入组筛选≥18 岁；分析只保年龄组,入组题 + 筛选逻辑,不披露是合法选项；不能缺失不解释,必须为上述值；不得存精确出生日期
+readers,gender,性别,integer,1=男；2=女；3=其他/不愿透露,—,否,自报；只作样本描述，不预设为分析必需,入组题,99=未答,"只允许 {1,2,3,99}"
+readers,education,教育程度,integer,1=初中及以下；2=高中/中专；3=大专；4=本科；5=硕士及以上；6=不愿透露；99=未答,—,否,自报最高教育程度；不用于排除,入组题,99=未答,"只允许 {1..6,99}"
+readers,social_media_freq,社交媒体使用频率,integer,1–7,—,是,“使用社交媒体（微信、抖音、微博、小红书等）浏览新闻/资讯的频率？”；1=几乎不…7=每天多次,入组前测；用于资格与描述,NA,1..7；资格阈值预先冻结，不事后改
+readers,ai_familiarity,AI 熟悉度,integer,1–7,—,是,“你熟悉生成式 AI（如 ChatGPT、DeepSeek、豆包等）的程度？”；1=完全不熟悉…7=非常熟悉,入组前测；只作描述/预设探索分析,NA,1..7
+readers,ai_attitude_pre,既有 AI 态度（前测）,integer,1–7,—,是,“总体而言，你如何看待在新闻生产中使用人工智能？”；1=非常负面…7=非常正面,入组前测；不得用处理后测量作混杂,NA,1..7；与 credibility 不同，不能互换
+readers,started_at,开始时间,datetime,ISO 8601，含时区（+08:00）,—,是,问卷开始（同意页提交）时间,系统时间戳,不允许,带时区；早于 completed_at
+readers,completed_at,完成时间,datetime,ISO 8601，含时区,—,是,问卷最终提交时间,系统时间戳,不允许,晚于 started_at；时长可核对
+readers,total_duration_sec,总作答时间,integer,≥0,秒,是,从同意页提交到最终提交,completed_at − started_at,NA,与两个时间戳一致；异常只 flagged，不按结果删
+readers,device_type,设备类型,integer,1=桌面/笔记本；2=手机；3=平板；4=未知,—,否,作答设备类别，仅用于技术检查与描述,问卷系统 UA 分类,99=未记录,不得保存完整 IP/设备指纹
+readers,duplicate_flag,重复提交标记,integer,0=否 / 1=是,—,否,有可核验的同设备/同 session/重复提交时为 1，并留 evidence,复核日志,0 默认,标记不是自动删；需两人复核与预注册规则
+readers,withdrawal,退出/中止,integer,0=否 / 1=是,—,否,中途退出或要求删除的记录；按伦理程序处理,系统/研究者记录,0 默认,与 consent 分开；不得继续使用已撤回数据
+readers,quality_flag,读者级质量标记,integer,0=无；1=关键缺失；2=注意力未过；3=时长异常；4=疑似重复；5=其他,—,否,读者层聚合标记；不因结果方向设 flag,质量检查汇总,0 默认,只取 0..5；与 quality_note 对应
+readers,quality_note,读者级质量备注,string,自由文本，不含可识别信息,—,否,flag 依据、复核人/日期和处置,人工复核,空,可回查
+stories,story_id,新闻编号（主键）,string,N01 等,—,是,新闻层主键；一篇一行,材料设计编号,不允许,唯一
+stories,topic,新闻题材,string,健康 / 科技 / 社会 / 文化 / 其他,—,是,题材分类，用于描述与预设探索,材料设计,不允许,取值表固定
+stories,title,新闻标题,string,冻结文本,—,是,该新闻的标题原文,授权材料/预试后冻结,不允许,四版本相同
+stories,word_count,字数,integer,≥0,字,否,正文汉字数（不含标点、空格、标题）；用于字数平衡,由冻结正文计算,NA,四版本应相同；与版本 content_hash 时记录
+stories,source_license,材料来源与授权,string,许可名称或授权记录编号,—,是,新闻正文/素材来源与许可条件；未知不得采集,材料授权文件,不允许,每个 story 有可回查记录
+stories,stimulus_status,材料状态,string,预试 / 已批准 / 演练占位 / 停用,—,是,材料是否可用于正式实验,材料审查,不允许,只有“已批准”进正式版本
+stories,frozen,是否冻结,integer,0=否 / 1=是,—,是,冻结后不得改正文；改动需新版本,材料版本记录,不允许,正式分析用 frozen=1 版本
+versions,version_id,版本编号（主键）,string,N01_A 等（story_id_condition）,—,是,一篇新闻×一个 condition 的刺激版本,材料管理系统,不允许,唯一；解析出的 story/condition 与行一致
+versions,story_id,新闻编号（外键）,string,N01 等,—,是,所属新闻,stories,不允许,存在
+versions,condition,对应实验组,string,A/B/C/D,—,是,该版本对应的 condition,材料设计,不允许,"A=(0,0)…D=(1,1)"
+versions,wording,措辞编码,integer,0=AI辅助制作；1=AI生成,—,是,该版本制作标签编码,材料设计,不允许,条件映射一致
+versions,review_shown,审核提示编码,integer,0=未说明；1=显示审核说明,—,是,该版本是否有显式审核说明,材料设计,不允许,条件映射一致
+versions,label_text,制作方式标签原文,string,AI辅助制作 / AI生成,—,是,实际渲染字符串，逐字符一致,材料模板,不允许,与 wording 对应
+versions,review_text,审核提示原文,string,本文已由人工编辑审核 / 空字符串,—,是,实际渲染字符串；未说明=空串,材料模板,空串≠缺失,review_shown=1 有文本；=0 为空
+versions,placement,标签与提示位置,string,固定模板，例如“标题下方，正文上方”,—,是,两因素文字在页面中的位置；各组一致,材料模板,不允许,四版本位置一致
+versions,content_hash,渲染内容哈希,string,64 位 SHA-256 十六进制,—,是,对该版本实际渲染 HTML/文本的 SHA-256 便于冻结,材料导出后计算,不允许,与证据清单一致
+versions,approved,版本审批,integer,0=未批 / 1=已批,—,是,是否经研究者确认可正式呈现,研究者确认,不允许,正式数据只引用 approved=1
+assignments,assignment_id,分配记录主键,string,A000001 等,—,是,一次读者×新闻的分配记录,随机分配系统,不允许,唯一
+assignments,reader_id,读者编号（外键）,string,P0001 等,—,是,被分配的读者,readers,不允许,存在
+assignments,story_id,新闻编号（外键）,string,N01 等,—,是,呈现哪篇新闻,stories,不允许,存在
+assignments,version_id,版本编号（外键）,string,N01_A 等,—,是,给该读者呈现的具体版本,versions,不允许,存在且 story/condition 一致
+assignments,condition,该读者的组,string,A/B/C/D,—,是,等于 readers.condition 与 version.condition,随机分配,不允许,三方一致
+assignments,order,呈现顺序,integer,1..K,位次,是,该篇在该读者的本次问卷中的顺序,随机排列并锁定,不允许,同一 reader 为 1..K 排列
+assignments,block,随机化区组,string,如 B01,—,否,随机区组编号：记录等比例分配或分层变量,随机化表,空=无区组,与随机化方案一致
+assignments,assigned_at,分配时间,datetime,ISO 8601 含时区,—,是,随机分配记录写入时间（在结果之前）,系统时间,不允许,早于作答时间

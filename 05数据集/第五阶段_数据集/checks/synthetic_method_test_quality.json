@@ -1,0 +1,289 @@
+{
+  "data_origin": "SYNTHETIC_METHOD_TEST — NOT HUMAN-SUBJECT DATA",
+  "clean": {
+    "rows": 384,
+    "checks": [
+      {
+        "name": "response_id unique",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": "duplicated response_id examples: []"
+      },
+      {
+        "name": "one response per reader x story",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "condition equals lookup of (wording, review_shown)",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": "expected map: A=(0,0), B=(1,0), C=(0,1), D=(1,1)"
+      },
+      {
+        "name": "each reader sees only one condition",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "all four conditions present",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "responses allocated across four conditions (not necessarily equal)",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": "{'A': 96, 'B': 96, 'C': 96, 'D': 96}"
+      },
+      {
+        "name": "every story appears in all four conditions",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": "stories=4; cells zero=0"
+      },
+      {
+        "name": "order is a 1..K permutation within each reader",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "credibility_1..3 in 1..7",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "credibility items are complete",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "credibility_mean equals mean of all three items",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": "tolerance=0.001; examples: []"
+      },
+      {
+        "name": "no credibility_mean when an item is missing",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "label_recall uses allowed codes {1,2,3,4,99}",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "label_recall_correct equals mapping from wording x recall",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "review_text present exactly when review_shown==1",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "label_text matches wording",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "story_id exists in stories table",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "version_id exists in versions table",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "response story/condition agree with version table",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "reader_id exists in readers table",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "response condition agrees with reader assignment",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "missing_reason in {0,1,2,3,4,5,99}",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "quality_flag in {0,1,2,3,4,5}",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      }
+    ]
+  },
+  "faulty": {
+    "rows": 385,
+    "checks": [
+      {
+        "name": "response_id unique",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": "duplicated response_id examples: ['R000001']"
+      },
+      {
+        "name": "one response per reader x story",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "condition equals lookup of (wording, review_shown)",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": "expected map: A=(0,0), B=(1,0), C=(0,1), D=(1,1)"
+      },
+      {
+        "name": "each reader sees only one condition",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "all four conditions present",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "responses allocated across four conditions (not necessarily equal)",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": "{'A': 95, 'B': 97, 'C': 96, 'D': 97}"
+      },
+      {
+        "name": "every story appears in all four conditions",
+        "status": "fail",
+        "n_violations": 3,
+        "detail": "stories=5; cells zero=3"
+      },
+      {
+        "name": "order is a 1..K permutation within each reader",
+        "status": "fail",
+        "n_violations": 2,
+        "detail": ""
+      },
+      {
+        "name": "credibility_1..3 in 1..7",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "credibility items are complete",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "credibility_mean equals mean of all three items",
+        "status": "fail",
+        "n_violations": 2,
+        "detail": "tolerance=0.001; examples: ['R000010', 'R000040']"
+      },
+      {
+        "name": "no credibility_mean when an item is missing",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "label_recall uses allowed codes {1,2,3,4,99}",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "label_recall_correct equals mapping from wording x recall",
+        "status": "fail",
+        "n_violations": 2,
+        "detail": ""
+      },
+      {
+        "name": "review_text present exactly when review_shown==1",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "label_text matches wording",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "story_id exists in stories table",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "version_id exists in versions table",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "response story/condition agree with version table",
+        "status": "fail",
+        "n_violations": 2,
+        "detail": ""
+      },
+      {
+        "name": "reader_id exists in readers table",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "response condition agrees with reader assignment",
+        "status": "fail",
+        "n_violations": 1,
+        "detail": ""
+      },
+      {
+        "name": "missing_reason in {0,1,2,3,4,5,99}",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      },
+      {
+        "name": "quality_flag in {0,1,2,3,4,5}",
+        "status": "pass",
+        "n_violations": 0,
+        "detail": ""
+      }
+    ]
+  }
+}

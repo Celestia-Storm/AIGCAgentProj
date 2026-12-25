@@ -1,0 +1,23 @@
+{
+  "data_origin": "SYNTHETIC_METHOD_TEST",
+  "warning": "扫描演练用模拟数据；不是人类受试者数据；不得用于任何假设检验或结论。",
+  "seed": 20261225,
+  "readers": 96,
+  "stories": 4,
+  "conditions_per_reader": {
+    "A": 24,
+    "B": 24,
+    "C": 24,
+    "D": 24
+  },
+  "clean_rows": 384,
+  "faulty_rows": 385,
+  "created": "2026-12-25",
+  "files": [
+    "SYNTHETIC_readers.csv",
+    "SYNTHETIC_responses_clean.csv",
+    "SYNTHETIC_responses_faulty.csv",
+    "SYNTHETIC_stories.csv",
+    "SYNTHETIC_versions.csv"
+  ]
+}

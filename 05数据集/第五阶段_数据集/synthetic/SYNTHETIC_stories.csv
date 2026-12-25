@@ -1,0 +1,5 @@
+﻿story_id,topic,title,word_count,source_license,stimulus_status,frozen
+N01,健康,【合成演练】第1篇示例新闻,425,SYNTHETIC_METHOD_TEST_NOT_REAL_STIMULUS,演练占位，不是正式材料,0
+N02,科技,【合成演练】第2篇示例新闻,450,SYNTHETIC_METHOD_TEST_NOT_REAL_STIMULUS,演练占位，不是正式材料,0
+N03,社会,【合成演练】第3篇示例新闻,475,SYNTHETIC_METHOD_TEST_NOT_REAL_STIMULUS,演练占位，不是正式材料,0
+N04,文化,【合成演练】第4篇示例新闻,500,SYNTHETIC_METHOD_TEST_NOT_REAL_STIMULUS,演练占位，不是正式材料,0

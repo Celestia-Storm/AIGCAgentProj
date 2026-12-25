@@ -1,0 +1,4 @@
+﻿dataset_id,dataset_name,file,bytes,sha256,source_url,path_in_source,accessed
+a4y7s,Altay & Gilardi (2024) Study 1 cleaned data,data_wide_clean.xlsx,285193,3e2f71eec91dae23709f4cbb8302efc95909821f7346762d52670d3da7d9db5e,https://osf.io/a4y7s/?view_only=b0961e720d7b4046bf275039119cdec3,Study 1/Data and Stats/Clean data/data_wide_clean.xlsx,2026-12-25
+a4y7s,Altay & Gilardi (2024) Study 1 cleaned data,data_long_clean.xlsx,3310404,d3ebeece917a7c00b7e3fa8226cf1a0cac79519acf5e2752fdd1395b232a01c4,https://osf.io/a4y7s/?view_only=b0961e720d7b4046bf275039119cdec3,Study 1/Data and Stats/Clean data/data_long_clean.xlsx,2026-12-25
+f8gqp,Wittenberg et al. (2025) replication materials,readme.txt,9545,0dfe58dd62b63241c350a93b100a9fcbf1158ed3b0a157d5f700b2212f5045a0,https://osf.io/f8gqp/,replication_materials/readme.txt,2026-12-25

@@ -1,0 +1,453 @@
+{
+  "captured": "2026-12-25",
+  "source": "OSF API v2 nodes/contributors/files/osfstorage",
+  "nodes": {
+    "bw2dh": {
+      "url": "https://osf.io/bw2dh/",
+      "title": "Sources of News Study on AI and Audience Trust",
+      "created": "2023-09-10T20:17:42.670033",
+      "modified": "2024-11-25T23:58:11.407644",
+      "contributors": [
+        "Benjamin Toff"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "Hey_Wire_Experiment-2.docx",
+          "size": 32506
+        },
+        {
+          "kind": "folder",
+          "name": "Replication Files",
+          "size": null
+        }
+      ],
+      "description": ""
+    },
+    "vu89h": {
+      "url": "https://osf.io/vu89h/",
+      "title": "How Do Americans Perceive Fully AI-Generated News? The Interplay of AI Attitudes, Political Ideology, and Issue Attitudes",
+      "created": "2025-07-24T08:27:59.808226",
+      "modified": "2026-09-01T15:38:19.166615",
+      "contributors": [
+        "Estel Seohyeon Huh",
+        "Pascal Merz",
+        "Christian von Sikorski"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "Preregistration.pdf",
+          "size": 185765
+        },
+        {
+          "kind": "file",
+          "name": "Syntax_AI-News.sps",
+          "size": 4565
+        },
+        {
+          "kind": "file",
+          "name": "Data_AI-News.sav",
+          "size": 142936
+        },
+        {
+          "kind": "file",
+          "name": "Supplemental Materials.docx",
+          "size": 674556
+        }
+      ],
+      "description": ""
+    },
+    "nrwb8": {
+      "url": "https://osf.io/nrwb8/",
+      "title": "AI Mediated Communication and Trust",
+      "created": "2023-06-20T09:46:35.656540",
+      "modified": "2025-09-23T10:19:30.922166",
+      "contributors": [
+        "Zoe Purcell",
+        "Maurice Jakesch"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "Preregistration for Trust Study 2.pdf",
+          "size": 73314
+        },
+        {
+          "kind": "file",
+          "name": "study2_noID.csv",
+          "size": 2355578
+        },
+        {
+          "kind": "file",
+          "name": "study1_noID.csv",
+          "size": 380122
+        },
+        {
+          "kind": "file",
+          "name": "purcell_analysis.Rmd",
+          "size": 56905
+        }
+      ],
+      "description": ""
+    },
+    "987v6": {
+      "url": "https://osf.io/987v6/",
+      "title": "Implied authenticity effect: PAP and Code for ICWSM paper",
+      "created": "2025-01-28T17:15:31.706618",
+      "modified": "2026-03-22T11:31:04.801769",
+      "contributors": [
+        "Fabian Pawelczyk"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "PAP_implied_authenticity_effect.pdf",
+          "size": 305533
+        },
+        {
+          "kind": "folder",
+          "name": "survey_material",
+          "size": null
+        },
+        {
+          "kind": "file",
+          "name": "submission_materials.zip",
+          "size": 23255576
+        }
+      ],
+      "description": "This study examines the spillover effects of labeling AI-generated content on perceived authenticity of unlabeled images in social media environments (Instagram)."
+    },
+    "4qe5j": {
+      "url": "https://osf.io/4qe5j/",
+      "title": "Influence of AI labels on social media users' trust and engagement",
+      "created": "2026-05-18T10:27:28.408141",
+      "modified": "2026-06-23T21:52:42.253921",
+      "contributors": [
+        "Minh Anh Nguyen"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "MAN_AILabels_Script.R",
+          "size": 24950
+        },
+        {
+          "kind": "file",
+          "name": "MAN_Codebook_AILabels.xlsx",
+          "size": 16344
+        },
+        {
+          "kind": "file",
+          "name": "Excel_RawData_AILAbels.xlsx",
+          "size": 103096
+        },
+        {
+          "kind": "file",
+          "name": "MAN_AILabels.RData",
+          "size": 175040
+        }
+      ],
+      "description": "Rapid technological advancements in artificial intelligence allow people to generate increasingly credible images which can be seen more and more on social media nowadays. This raises concerns about transparency, which platforms are trying to tackle using AI labels. For my Bachelor's thesis in Political Science at LMU Munich, I study how AI labels on social media platforms affect their users' trust and engagement. While AI labels should help increase transparency by determining whether AI is involved in the making of the content, it may altogether decrease trust (Toff &amp; Simon, 2025) and engagement, due to algorithmic aversion and implied authenticity effect. In an online experiment survey, participants are divided randomly into 2 groups that see the same Instagram post: one with AI labels (treatment group), the other without (control group). Trust and engagement are expected to be lower in the treatment group. This research provides more empirical evidence from a non-US context to a field with limited research."
+    },
+    "rvxgn": {
+      "url": "https://osf.io/rvxgn/",
+      "title": "How Graded AI Disclosure Labels and Text Type Shape Engagement Intention on Social Media: Dual Pathways Through Credibility and Narrative Transportation",
+      "created": "2026-10-15T10:19:25.126537",
+      "modified": "2026-10-22T04:14:51.529335",
+      "contributors": [
+        "Jingyi Cui",
+        "Xiaoli Wu"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "Tables.docx",
+          "size": 36556
+        },
+        {
+          "kind": "file",
+          "name": "Figure.docx",
+          "size": 687348
+        },
+        {
+          "kind": "file",
+          "name": "data.xlsx",
+          "size": 69594
+        }
+      ],
+      "description": ""
+    },
+    "a3n47": {
+      "url": "https://osf.io/a3n47/",
+      "title": "AI Labels and Engagement Intentions: Reviewed Manuscript and Reproduction Materials",
+      "created": "2026-10-28T16:17:22.717225",
+      "modified": "2026-10-29T07:41:23.071955",
+      "contributors": [
+        "Ruoyu Liu"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "ai_label_reproducibility.zip",
+          "size": 198100
+        },
+        {
+          "kind": "file",
+          "name": "FILE_MANIFEST.json",
+          "size": 919
+        },
+        {
+          "kind": "file",
+          "name": "ai_label_manuscript.pdf",
+          "size": 229913
+        },
+        {
+          "kind": "file",
+          "name": "README.md",
+          "size": 2210
+        },
+        {
+          "kind": "file",
+          "name": "ai_label_supplement.pdf",
+          "size": 155688
+        },
+        {
+          "kind": "file",
+          "name": "ai_label_manuscript_editable.docx",
+          "size": 46365
+        },
+        {
+          "kind": "folder",
+          "name": "2026-10-29-missingness-refinement",
+          "size": null
+        }
+      ],
+      "description": "Release materials for the exploratory reanalysis AI Labels and Engagement Intentions: Equivalence Bounds and Missing-Outcome Sensitivity by Ruoyu Liu. The analysis concerns questionnaire intentions, not observed online behavior. The author reported understanding and reviewing the manuscript on 29 October 2026 (China time); substantive AI assistance is disclosed. Original participant data are not redistributed. This component contains the current manuscript and reproducible aggregate materials; historical working files remain in the private parent project. This is not a peer-reviewed publication."
+    },
+    "xb9qk": {
+      "url": "https://osf.io/xb9qk/",
+      "title": "Processing AI-Generated News on Social Media: Effects of Authorship Labeling and Emotional Framing on Reader Response",
+      "created": "2025-01-21T09:03:38.267356",
+      "modified": "2025-01-21T09:09:15.625522",
+      "contributors": [
+        "Jue Zhou"
+      ],
+      "top_level_files": [
+        {
+          "kind": "folder",
+          "name": "experiment 1",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "experiment 2",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "experiment 3",
+          "size": null
+        }
+      ],
+      "description": ""
+    },
+    "v8tc9": {
+      "url": "https://osf.io/v8tc9/",
+      "title": "Asymmetric Effects of AI Disclosure",
+      "created": "2026-09-21T17:29:38.677168",
+      "modified": "2026-09-21T17:39:52.055766",
+      "contributors": [
+        "Ruiqian Yang"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "Study 1.xlsx",
+          "size": 79776
+        },
+        {
+          "kind": "file",
+          "name": "Study 2.xlsx",
+          "size": 153695
+        },
+        {
+          "kind": "file",
+          "name": "Study 3.xlsx",
+          "size": 122904
+        }
+      ],
+      "description": ""
+    },
+    "83fbq": {
+      "url": "https://osf.io/83fbq/",
+      "title": "AI disclosure in health messages",
+      "created": "2024-12-16T15:28:30.030633",
+      "modified": "2026-12-14T20:34:26.762225",
+      "contributors": [
+        "Jacob A. Long"
+      ],
+      "top_level_files": [
+        {
+          "kind": "file",
+          "name": "Stimuli.docx",
+          "size": 33030419
+        },
+        {
+          "kind": "file",
+          "name": "README.md",
+          "size": 1960
+        },
+        {
+          "kind": "file",
+          "name": "data_anonymized.csv",
+          "size": 442082
+        },
+        {
+          "kind": "file",
+          "name": "Analyses.qmd",
+          "size": 47868
+        },
+        {
+          "kind": "file",
+          "name": "Analyses.html",
+          "size": 1733236
+        },
+        {
+          "kind": "file",
+          "name": "read_data.R",
+          "size": 173
+        },
+        {
+          "kind": "file",
+          "name": "Questionnaire.docx",
+          "size": 25375
+        },
+        {
+          "kind": "file",
+          "name": "Online Supplement.docx",
+          "size": 31024
+        }
+      ],
+      "description": "This preregistration describes a project exploring the impacts of disclosing the usage of AI to generate public health messages."
+    },
+    "d8ykc": {
+      "url": "https://osf.io/d8ykc/",
+      "title": "Making AI-Generated News Visible: Disclosure Form and Textual Signatures in a Chinese Financial Daily's AI News Flashes",
+      "created": "2026-08-20T11:05:12.939484",
+      "modified": "2026-08-20T11:27:35.785849",
+      "contributors": [
+        "Yigang Liu"
+      ],
+      "top_level_files": [
+        {
+          "kind": "folder",
+          "name": "code",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "data_coded",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "analysis_output",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "validation",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "figures",
+          "size": null
+        },
+        {
+          "kind": "file",
+          "name": "README.md",
+          "size": 1189
+        }
+      ],
+      "description": "Data and code for the manuscript under review at Digital Journalism. Single-outlet case study of AI-generated news disclosure in National Business Daily (每经AI快讯) under China's mandatory labelling regime. Contains: analysis code, coded variables (no full article text, copyright of the outlet), analysis outputs, second-coder verification materials, and publication figures."
+    },
+    "zusxj": {
+      "url": "https://osf.io/zusxj/",
+      "title": "The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor",
+      "created": "2026-11-08T22:35:05.850571",
+      "modified": "2026-11-08T22:48:28.757019",
+      "contributors": [
+        "Panagiotis Kourtesis",
+        "Aikaterini Salpa",
+        "Konstantina Michail",
+        "Eleni Konsolaki"
+      ],
+      "top_level_files": [
+        {
+          "kind": "folder",
+          "name": "1_Materials",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "2_Data",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "3_Code",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "4_Results",
+          "size": null
+        },
+        {
+          "kind": "file",
+          "name": "README.md",
+          "size": 4859
+        }
+      ],
+      "description": "AI-generated news anchors can now look and sound human. It is unclear whether a human-like anchor makes viewers trust what it says, even when the information is wrong. In a 3 × 3 within-subjects design, 92 adults watched nine 8-s news clips in which a synthetic anchor (low, medium or high anthropomorphism) delivered a claim about physical activity and mental health that was accurate, hedged or overclaimed. Trust, credibility and perceived anthropomorphism were rated after each clip, and gaze was recorded with webcam eye tracking. Trust and credibility rose from the low to the medium to the high anthropomorphism level, with diminishing returns. Accuracy had smaller effects: the overclaimed claim was rated least credible, whereas the accurate claim was not rated above the hedged claim. The anthropomorphism effects were accounted for by perceived anthropomorphism. Viewers looked longer at the newsroom video wall when the anchor was highly human-like (Holm p = .039), whereas dwell on the anchor did not differ after correction. Within participants, attention to the anchor was associated with higher credibility. The overclaimed claim from the high-anthropomorphism anchor was nonetheless rated above the accurate claim from the low-anthropomorphism anchor. Human-like AI anchors therefore need accuracy safeguards."
+    },
+    "bvtym": {
+      "url": "https://osf.io/bvtym/",
+      "title": "The Unintended Consequences of Labeling AI-Generated Media Online",
+      "created": "2024-11-04T17:23:00.941781",
+      "modified": "2025-12-19T05:43:15.778852",
+      "contributors": [
+        "Gabrielle Peloquin-Skulski",
+        "Kai Zhou",
+        "Ziv Epstein",
+        "Adam J. Berinsky",
+        "David Rand"
+      ],
+      "top_level_files": [
+        {
+          "kind": "folder",
+          "name": "material",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "pre_analysis_plan",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "crowdsourcing_ratings",
+          "size": null
+        },
+        {
+          "kind": "folder",
+          "name": "replication_files",
+          "size": null
+        }
+      ],
+      "description": ""
+    }
+  }
+}
